@@ -1,4 +1,4 @@
-### Hi there, I'm Sofian 👋
+### Hi there, I'm Soufiane 👋
 
 I'm a recent Computer Science graduate from Morocco, passionate about the intersection of Artificial Intelligence and decentralization. I'm currently diving deep into the Web3 space, exploring everything from smart contracts to intelligent dApps.
 
